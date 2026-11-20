@@ -5,8 +5,8 @@ export function Hero() {
   return (
     <section className="relative overflow-hidden bg-primary text-primary-foreground">
       <Mark
-        variant="mono"
-        className="pointer-events-none absolute -right-10 top-10 h-[14rem] w-[28rem] text-accent sm:h-[17rem] sm:w-[34rem] lg:-right-6 lg:h-[20rem] lg:w-[40rem]"
+        variant="wash"
+        className="pointer-events-none absolute -right-10 top-10 h-[14rem] w-[28rem] sm:h-[17rem] sm:w-[34rem] lg:-right-6 lg:h-[20rem] lg:w-[40rem]"
       />
       <div className="relative mx-auto grid max-w-6xl gap-12 px-6 py-20 md:py-28 lg:grid-cols-[minmax(0,1.4fr)_minmax(0,0.8fr)] lg:items-end lg:py-32">
         <div className="space-y-8">
