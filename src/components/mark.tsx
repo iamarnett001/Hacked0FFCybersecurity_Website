@@ -26,7 +26,7 @@ export function Mark({
           variant === "onDark"
             ? "fill-primary-foreground"
             : isWash
-              ? "fill-primary stroke-background"
+              ? "fill-primary stroke-accent/50"
               : "fill-primary"
         }
         d="M6 46 L32 12 L44 30 L66 4 L89 46 Z"
