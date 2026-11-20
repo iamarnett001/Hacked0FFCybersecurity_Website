@@ -9,7 +9,7 @@ export function SiteHeader() {
     <header className="sticky top-0 z-50 border-b border-border bg-background">
       <div className="mx-auto flex h-20 max-w-6xl items-center justify-between gap-4 px-6">
         <Link href="/" className="flex min-w-0 items-center gap-3 text-foreground sm:gap-4">
-          <Mark className="size-11 shrink-0 text-primary sm:size-12" />
+          <Mark className="h-10 w-[4.4rem] shrink-0 sm:h-11 sm:w-20" />
           <span className="font-heading text-xl leading-[1.05] tracking-tight text-foreground sm:text-2xl lg:text-3xl">
             Sovereignty Cybersecurity
           </span>

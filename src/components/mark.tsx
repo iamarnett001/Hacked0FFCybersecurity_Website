@@ -1,26 +1,34 @@
-export function Mark({ className }: { className?: string }) {
+type MarkVariant = "brand" | "onDark" | "mono";
+
+export function Mark({
+  className,
+  variant = "brand",
+}: {
+  className?: string;
+  variant?: MarkVariant;
+}) {
+  // Gold far range, navy near range — same silhouette as the business card.
+  // On navy, one shared opacity made the ranges collapse into a single shape.
+  // Split the wash so the far range stays lighter than the near range.
+  const farClass =
+    variant === "mono" ? "fill-current opacity-[0.10]" : "fill-accent";
+  const nearClass =
+    variant === "brand"
+      ? "fill-primary"
+      : variant === "onDark"
+        ? "fill-primary-foreground"
+        : "fill-current opacity-[0.22]";
+
   return (
     <svg
-      viewBox="0 0 32 32"
+      viewBox="0 0 90 46"
       aria-hidden="true"
       className={className}
-      fill="none"
     >
-      {/* Twin peaks and a ridgeline — the climb, then the view. */}
-      <path
-        d="M3 24 L12 9 L16 15.5 L21.5 6 L29 24"
-        stroke="currentColor"
-        strokeWidth="1.45"
-        strokeLinejoin="round"
-        strokeLinecap="round"
-      />
-      <path
-        d="M3 24 H29"
-        stroke="currentColor"
-        strokeWidth="1.45"
-        strokeLinecap="round"
-      />
-      <circle cx="21.5" cy="6" r="1.55" fill="currentColor" />
+      {/* Far range: gold peaks that show on the left flank and in the saddle. */}
+      <path className={farClass} d="M1 46 L16 20 L26 32 L42 8 L68 46 Z" />
+      {/* Near range: two navy peaks, the right one is the summit. */}
+      <path className={nearClass} d="M6 46 L32 12 L44 30 L66 4 L89 46 Z" />
     </svg>
   );
 }
