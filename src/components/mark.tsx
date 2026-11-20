@@ -26,13 +26,13 @@ export function Mark({
           variant === "onDark"
             ? "fill-primary-foreground"
             : isWash
-              ? "fill-primary stroke-accent"
+              ? "fill-primary stroke-background"
               : "fill-primary"
         }
         d="M6 46 L32 12 L44 30 L66 4 L89 46 Z"
         strokeLinejoin={isWash ? "round" : undefined}
         strokeLinecap={isWash ? "round" : undefined}
-        strokeWidth={isWash ? 1.15 : undefined}
+        strokeWidth={isWash ? 0.55 : undefined}
       />
     </svg>
   );
