@@ -12,9 +12,10 @@ export function WhyItMatters() {
             Attackers follow the easiest route. A program changes the terrain.
           </h2>
           <p className="mt-5 text-base leading-relaxed text-muted-foreground">
-            Headlines follow famous names. Criminals follow valuable data, open
-            vendors, and programs with no one at the summit. That describes
-            organizations of every size that have tools, but not ownership.
+            Headlines follow famous names. Criminals follow valuable data. They
+            look for open vendors and programs with no one at the summit. That
+            describes organizations of every size that have tools but not
+            ownership.
           </p>
         </div>
 

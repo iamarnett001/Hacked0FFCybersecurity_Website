@@ -13,9 +13,8 @@ export function Services() {
           </h2>
           <p className="mt-5 text-base leading-relaxed text-muted-foreground">
             Retain a senior cybersecurity counterpart who has already walked
-            this terrain. Assessments, incident response planning, vendor
-            oversight, and program development can be delivered on their own,
-            or as part of that relationship.
+            this terrain. We can take the full climb with you or only the parts
+            you need.
           </p>
         </div>
 

@@ -12,7 +12,7 @@ export function Hero() {
               Fractional cybersecurity leadership
             </p>
             <p className="text-sm text-primary-foreground/70">
-              For organizations that need a senior counterpart, not another product
+              For organizations that need a senior counterpart. Not another product
             </p>
           </div>
           <h1 className="font-heading text-4xl leading-[1.12] font-medium tracking-tight text-balance sm:text-5xl lg:text-6xl">
@@ -45,9 +45,9 @@ export function Hero() {
           </p>
           <p className="mt-4 text-sm leading-relaxed text-primary-foreground/70">
             Organizations of every size face the same sophisticated attacks.
-            What changes the outcome is whether someone with judgment is
-            responsible for the route — and whether you buy only the work that
-            belongs on it.
+            What changes the climb and how good the view is depends on the
+            routes you take. Having a guide you trust who has been there before
+            makes all the difference.
           </p>
         </aside>
       </div>

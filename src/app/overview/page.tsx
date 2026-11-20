@@ -72,8 +72,7 @@ export default function OverviewPage() {
                 What you walk away with
               </p>
               <h2 className="mt-4 font-heading text-3xl leading-tight font-medium tracking-tight sm:text-4xl">
-                A summary of exposure, gaps, and whether the spend matches the
-                protection.
+                Exposure. Gaps. Whether the spend matches the protection.
               </h2>
               <p className="mt-5 text-base leading-relaxed text-muted-foreground">
                 {overview.closing}
@@ -107,7 +106,7 @@ export default function OverviewPage() {
                 Tell us who you are.
               </h2>
               <p className="mt-5 text-base leading-relaxed text-muted-foreground">
-                This is a conversation starter, not a questionnaire that tries
+                This is a conversation starter. Not a questionnaire that tries
                 to replace one. We use these details to size the discussion to
                 your company.
               </p>
