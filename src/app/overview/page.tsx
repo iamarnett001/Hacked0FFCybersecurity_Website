@@ -30,7 +30,7 @@ export default function OverviewPage() {
               variant="wash"
               className="pointer-events-none absolute top-10 right-6 h-[11rem] w-[22rem] sm:h-[14rem] sm:w-[28rem]"
             />
-            <p className="relative text-[11px] font-medium tracking-[0.28em] uppercase text-accent">
+            <p className="text-[11px] font-medium tracking-[0.28em] uppercase text-accent">
               {overview.eyebrow}
             </p>
             <h1 className="mt-4 max-w-3xl font-heading text-4xl leading-[1.12] font-medium tracking-tight sm:text-5xl">
