@@ -14,6 +14,10 @@ test("information request subject starts with the help topic", () => {
     informationRequestSubject("assessment"),
     "Information Request - Assessment",
   );
+  assert.equal(
+    informationRequestSubject("overview"),
+    "Information Request - Request an Overview",
+  );
 });
 
 test("strips CR/LF used in header injection", () => {
