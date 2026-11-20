@@ -30,7 +30,7 @@ const emptyFields: Fields = {
   email: "",
   organization: "",
   phone: "",
-  interest: "unsure",
+  interest: "leadership",
   message: "",
 };
 
@@ -108,7 +108,7 @@ export function ContactForm() {
         </Field>
       </div>
       <div className="grid gap-5 sm:grid-cols-2">
-        <Field label="Company or family office" htmlFor="inquiry-organization">
+        <Field label="Organization" htmlFor="inquiry-organization">
           <input
             id="inquiry-organization"
             name="organization"

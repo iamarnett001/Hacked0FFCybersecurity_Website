@@ -9,12 +9,12 @@ export function WhyItMatters() {
             Why it matters
           </p>
           <h2 className="mt-4 font-heading text-3xl leading-tight font-medium tracking-tight text-balance sm:text-4xl">
-            Small businesses are not overlooked. They are preferred.
+            Attackers follow the easiest route. A program changes the terrain.
           </h2>
           <p className="mt-5 text-base leading-relaxed text-muted-foreground">
-            Headlines follow the Fortune 500. Criminals follow the path of least
-            resistance: valuable data, banking access, and no one watching after
-            hours. That describes most family and closely held companies.
+            Headlines follow famous names. Criminals follow valuable data, open
+            vendors, and programs with no one at the summit. That describes
+            organizations of every size that have tools, but not ownership.
           </p>
         </div>
 

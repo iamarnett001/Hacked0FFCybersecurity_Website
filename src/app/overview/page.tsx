@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 
+import { Mark } from "@/components/mark";
 import { OverviewForm } from "@/components/overview-form";
 import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
@@ -23,8 +24,9 @@ export default function OverviewPage() {
     <>
       <SiteHeader />
       <main className="flex-1">
-        <section className="bg-primary text-primary-foreground">
-          <div className="mx-auto max-w-6xl px-6 py-16 md:py-24">
+        <section className="relative overflow-hidden bg-primary text-primary-foreground">
+          <Mark className="pointer-events-none absolute -right-6 top-6 size-[14rem] text-accent opacity-[0.12] sm:size-[18rem]" />
+          <div className="relative mx-auto max-w-6xl px-6 py-16 md:py-24">
             <p className="text-[11px] font-medium tracking-[0.28em] uppercase text-accent">
               {overview.eyebrow}
             </p>

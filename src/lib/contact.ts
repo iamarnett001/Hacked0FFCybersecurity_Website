@@ -102,7 +102,7 @@ export function validateContact(payload: ContactPayload): string | null {
   }
 
   if (payload.organization && !isCompanyName(payload.organization)) {
-    return "Please enter a valid company or family office name.";
+    return "Please enter a valid organization name.";
   }
 
   if (payload.message && !isSafePlainText(payload.message)) {

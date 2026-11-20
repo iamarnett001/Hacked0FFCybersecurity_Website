@@ -1,23 +1,26 @@
 export function Mark({ className }: { className?: string }) {
   return (
-    <svg viewBox="0 0 32 32" aria-hidden="true" className={className}>
-      <rect
-        x="4"
-        y="8"
-        width="24"
-        height="18"
-        rx="1.5"
-        fill="none"
+    <svg
+      viewBox="0 0 32 32"
+      aria-hidden="true"
+      className={className}
+      fill="none"
+    >
+      {/* Twin peaks and a ridgeline — the climb, then the view. */}
+      <path
+        d="M3 24 L12 9 L16 15.5 L21.5 6 L29 24"
         stroke="currentColor"
-        strokeWidth="1.35"
+        strokeWidth="1.45"
+        strokeLinejoin="round"
+        strokeLinecap="round"
       />
       <path
-        d="M10 8V7.2C10 4.4 12.7 2.2 16 2.2S22 4.4 22 7.2V8"
-        fill="none"
+        d="M3 24 H29"
         stroke="currentColor"
-        strokeWidth="1.35"
+        strokeWidth="1.45"
+        strokeLinecap="round"
       />
-      <circle cx="16" cy="16.5" r="1.6" fill="currentColor" />
+      <circle cx="21.5" cy="6" r="1.55" fill="currentColor" />
     </svg>
   );
 }

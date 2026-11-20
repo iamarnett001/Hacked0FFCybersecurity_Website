@@ -4,16 +4,14 @@ export const site = {
   domain: "sovereigntycyber.com",
   email: "info@sovereigntycyber.com",
   tagline:
-    "When business is personal, you need a cybersecurity professional you can trust.",
-  positioning: `We help family businesses, closely held companies, and high-net-worth households identify and reduce cyber risk through practical, effective security solutions.
+    "You only appreciate the climb from the summit. A cybersecurity program is no different.",
+  positioning: `Fractional cybersecurity leadership for organizations that need a senior counterpart at the table — not another stack of tools.
 
-No buzzwords.
-                 No bloated programs.
-                                      No selling you what you don't need.
+The work is the ascent: clear-eyed judgment, a route that fits your terrain, and a program you can actually run when you reach the top.
 
-Just clear advice, meaningful protection, and a trusted partner focused on your cyber risk, so you can focus on your business.`,
+Assessments, incident response planning, vendor oversight, and security program development can stand on their own, or travel with that relationship.`,
   description:
-    "Trusted cybersecurity counsel for family businesses and high-net-worth owners. Assessment, managed protection, and incident readiness without building an internal security team.",
+    "Fractional cybersecurity leadership for organizations that need seasoned judgment without standing up a full security department. Assessments, incident response planning, vendor oversight, and program development — independently or as part of the relationship.",
 } as const;
 
 export const nav = [
@@ -31,9 +29,10 @@ export const overview = {
   eyebrow: "A right-sized first look",
   lead: "A personalized cybersecurity program overview — not a one-size-fits-all package.",
   positioning:
-    "This overview is designed to answer the questions owners actually ask before they spend more, or live with too little protection.",
+    "This overview is designed to answer the questions leaders actually ask before they spend more, or live with too little protection.",
   closing:
-    "Cybersecurity is not one-size-fits-all. Let us show you what a right-sized cyber program would look like for you.",
+    "Cybersecurity is not one-size-fits-all. Let us show you what a right-sized program would look like from the summit of your own terrain.",
+  // Starting SKU for a single small site — not a statement of who we serve.
   pricing:
     "The Cybersecurity Overview starts at $199 for a single site with less than 10 employees.",
   questions: [
@@ -68,26 +67,26 @@ export const overview = {
 
 export const stats = [
   {
-    value: "81%",
-    label: "of small businesses reported suffering a security breach, a data breach or both in the past year.",
-    source: "Identity Theft Resource Center, 2025 Business Impact Report",
-    href: "https://www.idtheftcenter.org/post/2025-business-impact-report-cybercrime-costs-passed-consumers/",
+    value: "$4.99M",
+    label: "global average cost of a data breach — up 12% in a year, regardless of headline size.",
+    source: "IBM Cost of a Data Breach Report, 2026",
+    href: "https://newsroom.ibm.com/2026-07-29-ibm-study-one-in-four-malicious-breaches-are-ai-enabled%2C-costing-companies-6-million-on-average?lnk=hpln1id",
   },
   {
-    value: "70%",
-    label: "of small-business Incident Responces were associated with ransomware",
-    source: "Sophos, Annual Threat Report 2025: Cybercrime on Main Street",
-    href: "https://www.sophos.com/en-gb/blog/the-sophos-annual-threat-report-cybercrime-on-main-street-2025",
+    value: "48%",
+    label: "of all breaches involved ransomware, up from 44% the year before.",
+    source: "Verizon, 2026 Data Breach Investigations Report",
+    href: "https://www.verizon.com/business/resources/reports/dbir/",
   },
   {
-    value: "15%",
-    label: "of different attack techniques are now being bolstered by generative AI",
-    source: "Verizon, 2026 Data Breach Investigations Report, May 2026",
+    value: "60%",
+    label: "year-over-year increase in breaches with third-party involvement.",
+    source: "Verizon, 2026 Data Breach Investigations Report",
     href: "https://www.verizon.com/business/resources/reports/dbir/",
   },
   {
     value: "56%",
-    label: "increase of AI-enabled malicious breaches in the last year",
+    label: "increase in AI-enabled malicious breaches; one in four malicious breaches now use AI.",
     source: "IBM Cost of a Data Breach Report, 2026",
     href: "https://newsroom.ibm.com/2026-07-29-ibm-study-one-in-four-malicious-breaches-are-ai-enabled%2C-costing-companies-6-million-on-average?lnk=hpln1id",
   },
@@ -99,71 +98,95 @@ export const supportingFacts: {
   source?: string;
 }[] = [
   {
-    title: "You are not too small to be a target.",
-    body: "Attackers look for valuable data and weak defenses, not headlines. Family businesses hold payroll, banking access, customer records, and personal wealth in the same environment — and often without a dedicated security team.",
+    title: "Attackers follow the easiest route.",
+    body: "They look for valuable data and thin programs, not a particular company size. Payroll, banking access, customer records, and intellectual property sit on the same ridgeline — and often without a senior owner of the whole.",
   },
   {
     title: "Antivirus is not a security program.",
-    body: "About 75% of attacks are now malware-free, using stolen credentials and built-in tools that legacy antivirus never sees. A firewall and a password policy are hygiene, not protection.",
+    body: "79% of detections CrowdStrike observed were malware-free, using stolen credentials and built-in tools that legacy antivirus never sees. A firewall and a password policy are base camp, not the summit.",
     source: "CrowdStrike Global Threat Report, 2025",
   },
   {
-    title: "Recovery is not a given.",
-    body: "One in three small businesses say they would likely or definitely close after a cyberattack. For a family company, that is not an IT outage. It is the business, the reputation, and the household.",
-    source: "TechValidate survey of SMBs, 2024",
+    title: "The cost is more than the invoice.",
+    body: "Detection, disruption, and lost business now make up most of a breach's price. Recovery is a climb of its own — reputation, operations, and trust — and it is harder without a route already mapped.",
+    source: "IBM Cost of a Data Breach Report, 2026",
   },
 ];
 
 export const audiences = [
   {
-    title: "Family businesses",
-    body: "Owners who live the P&L, share a last name with the company, and cannot afford a 24/7 security department.",
+    title: "Owners and executives",
+    body: "Leaders who live the P&L and need a counterpart they can call — not a ticket queue or a 200-page enterprise proposal.",
   },
   {
-    title: "Closely held companies",
-    body: "Small groups of partners who need a trusted advisor, not a vendor ticket queue or a 200-page enterprise proposal.",
+    title: "Organizations without a full-time CISO",
+    body: "Growing, mid-market, and established companies that need senior cybersecurity leadership without standing up a department.",
   },
   {
-    title: "Family offices & high-net-worth households",
-    body: "Where business systems, personal wealth, travel, staff, and third parties overlap, a breach is both financial and personal.",
+    title: "Programs that have tools, not ownership",
+    body: "Where vendors, audits, and controls already exist, but no one owns the ridgeline: risk, spend, and what happens when something fails.",
   },
 ] as const;
+
+export const leadership = {
+  title: "Fractional cybersecurity leadership",
+  offer: "A senior cybersecurity counterpart — retained, accountable, and already familiar with this terrain.",
+  promise:
+    "You are not buying a catalog of services. You are retaining judgment: someone who has sat in the chair, can see the whole range, and will tell you which slopes are worth the effort.",
+  outcomes: [
+    "A named leader who sets direction and answers when it counts",
+    "A program sized to your operations — not a borrowed enterprise template",
+    "Assessments, vendors, response, and build-out pulled in only when they belong",
+  ],
+} as const;
 
 export const services = [
   {
     number: "01",
-    title: "Assess & understand",
-    offer: "Initial IT and cybersecurity assessment, documentation, and recommendations",
+    title: "Assessment",
+    offer: "A clear picture of exposure, controls, and what is worth doing first",
     promise:
-      "A clear picture of what you have, where risk actually sits, and what is worth doing first.",
+      "Map the terrain before you spend. What you have, where risk actually sits, and a route sized to how you operate.",
     outcomes: [
       "A documented baseline of systems, users, vendors, and data",
-      "A plain-language view of your real exposure — not a scare deck",
-      "A prioritized roadmap sized to how you actually operate",
+      "A plain-language view of real exposure — not a scare deck",
+      "A prioritized roadmap you can take independently or fold into a leadership engagement",
     ],
   },
   {
     number: "02",
-    title: "Protect & manage",
-    offer: "Managed IT and cybersecurity services",
+    title: "Incident response planning",
+    offer: "Readiness, playbooks, and coordination before you need them",
     promise:
-      "Someone competent is watching, maintaining, and answering — so technology stays available and attackers do not get a free pass.",
+      "When something goes wrong, you already know who to call, what to do, and how to keep operations moving.",
     outcomes: [
-      "Proactive monitoring, patching, and vulnerability management",
-      "Threat detection with a human who will pick up the phone",
-      "Less operational burden on owners and a lean internal team",
+      "A response plan leadership can actually use",
+      "A coordinator function, not a binder on a shelf",
+      "Legal, insurance, and specialist resources lined up in advance",
     ],
   },
   {
     number: "03",
-    title: "Prepare & respond",
-    offer: "Incident response planning, readiness, and coordination",
+    title: "Vendor oversight",
+    offer: "Accountability for the third parties already on your ridgeline",
     promise:
-      "When something goes wrong, you already know who to call, what to do, and how to keep the business moving.",
+      "Most programs leak through someone else's door. We help you see which vendors matter, what they actually protect, and where the contract does not match the risk.",
     outcomes: [
-      "A client-specific response plan and playbooks leadership can actually use",
-      "A coordinator function, not a binder that sits on a shelf",
-      "Cyber insurance, legal, and specialist resources lined up before you need them",
+      "A ranked view of vendor exposure, not a spreadsheet museum",
+      "Questions and evidence requirements your team can reuse",
+      "Clear ownership of who watches what after the ink is dry",
+    ],
+  },
+  {
+    number: "04",
+    title: "Security program development",
+    offer: "Build the program you will still want to run a year from now",
+    promise:
+      "Policies, cadence, and controls that fit your organization — enough structure to hold, not so much that the climb becomes the product.",
+    outcomes: [
+      "A written program matched to your operations and risk",
+      "A practical operating cadence for leadership and the team",
+      "A path from today's gaps to a program you can explain to a board, a bank, or an insurer",
     ],
   },
 ] as const;
@@ -174,22 +197,24 @@ export const outcomes = [
     body: "You know what is in your environment, who has access, and which risks are worth money this quarter.",
   },
   {
-    title: "Protection without a security department",
-    body: "You get the function of a trusted IT and cybersecurity lead — without hiring, managing, or retaining one.",
+    title: "Leadership without a department",
+    body: "You get the function of a trusted cybersecurity lead — without hiring, managing, or retaining a full-time bench.",
   },
   {
     title: "Calm when it counts",
     body: "Incidents are coordinated, insurers and specialists are already identified, and you are not improvising at 2 a.m.",
   },
   {
-    title: "A partner who answers to you",
-    body: "Advice is tailored to a family or closely held business. No upsell theater. No one-size-fits-all stack.",
+    title: "A counterpart who answers to you",
+    body: "Advice is tailored to how you actually operate. No upsell theater. No one-size-fits-all stack.",
   },
 ] as const;
 
 export const interests = [
-  { value: "assessment", label: "Assessment and roadmap" },
-  { value: "managed", label: "Managed IT and cybersecurity" },
-  { value: "response", label: "Incident readiness" },
+  { value: "leadership", label: "Fractional cybersecurity leadership" },
+  { value: "assessment", label: "Assessment" },
+  { value: "response", label: "Incident response planning" },
+  { value: "vendors", label: "Vendor oversight" },
+  { value: "program", label: "Security program development" },
   { value: "unsure", label: "Not sure — start with a conversation" },
 ] as const;

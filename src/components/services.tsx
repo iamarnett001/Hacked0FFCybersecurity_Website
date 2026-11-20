@@ -1,4 +1,4 @@
-import { services } from "@/lib/site";
+import { leadership, services } from "@/lib/site";
 
 export function Services() {
   return (
@@ -6,21 +6,49 @@ export function Services() {
       <div className="mx-auto max-w-6xl px-6 py-20 md:py-24">
         <div className="max-w-2xl">
           <p className="text-[11px] font-medium tracking-[0.28em] uppercase text-muted-foreground">
-            Services
+            How we work
           </p>
           <h2 className="mt-4 font-heading text-3xl leading-tight font-medium tracking-tight sm:text-4xl">
-            Flexible and connected cybersecurity services available individually
-            or as a cybersecurity program.
+            Fractional leadership first. Focused work when it belongs.
           </h2>
           <p className="mt-5 text-base leading-relaxed text-muted-foreground">
-            Each engagement is sized to your environment, operations, and risk, 
-            not a packaged SKU. The objective is a trusted partner who helps you
-            understand risk, improve security, keep technology running, and able 
-            to respond when something goes wrong.
+            Retain a senior cybersecurity counterpart who has already walked
+            this terrain. Assessments, incident response planning, vendor
+            oversight, and program development can be delivered on their own,
+            or as part of that relationship.
           </p>
         </div>
 
-        <ol className="mt-14 space-y-0 divide-y divide-border border-y border-border">
+        <article className="mt-14 border border-border bg-secondary/50 p-8 md:p-10">
+          <p className="text-[11px] font-medium tracking-[0.22em] uppercase text-muted-foreground">
+            Primary offering
+          </p>
+          <h3 className="mt-3 font-heading text-3xl font-medium tracking-tight">
+            {leadership.title}
+          </h3>
+          <p className="mt-2 text-sm font-medium text-foreground/80">
+            {leadership.offer}
+          </p>
+          <p className="mt-4 max-w-3xl text-sm leading-relaxed text-muted-foreground">
+            {leadership.promise}
+          </p>
+          <ul className="mt-6 grid gap-3 sm:grid-cols-3">
+            {leadership.outcomes.map((outcome) => (
+              <li
+                key={outcome}
+                className="flex gap-3 text-sm leading-relaxed text-foreground"
+              >
+                <span
+                  aria-hidden="true"
+                  className="mt-2 size-1.5 shrink-0 rounded-full bg-accent"
+                />
+                {outcome}
+              </li>
+            ))}
+          </ul>
+        </article>
+
+        <ol className="mt-4 space-y-0 divide-y divide-border border-y border-border">
           {services.map((service) => (
             <li
               key={service.number}

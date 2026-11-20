@@ -7,10 +7,10 @@ import { nav } from "@/lib/site";
 export function SiteHeader() {
   return (
     <header className="sticky top-0 z-50 border-b border-border bg-background">
-      <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-6">
-        <Link href="/" className="flex items-center gap-3 text-foreground">
-          <Mark className="size-7 text-primary" />
-          <span className="font-heading text-base tracking-tight text-foreground sm:text-lg">
+      <div className="mx-auto flex h-20 max-w-6xl items-center justify-between gap-4 px-6">
+        <Link href="/" className="flex min-w-0 items-center gap-3 text-foreground sm:gap-4">
+          <Mark className="size-11 shrink-0 text-primary sm:size-12" />
+          <span className="font-heading text-xl leading-[1.05] tracking-tight text-foreground sm:text-2xl lg:text-3xl">
             Sovereignty Cybersecurity
           </span>
         </Link>

@@ -1,9 +1,9 @@
 # Sovereignty Cybersecurity
 
-A professional marketing site for cybersecurity services aimed at family businesses, closely held companies, and high-net-worth households.
+A professional marketing site for Sovereignty Cybersecurity. The primary offering is fractional cybersecurity leadership; assessments, incident response planning, vendor oversight, and security program development can be delivered independently or as part of that relationship.
 
 **Company:** Sovereignty Cybersecurity  
-**Tagline:** When business is personal, you need a cybersecurity professional you can trust.
+**Tagline:** You only appreciate the climb from the summit. A cybersecurity program is no different.
 
 Live site: [https://sovereigntycyber.com](https://sovereigntycyber.com)
 

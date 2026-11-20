@@ -12,7 +12,7 @@ import { acceptRequest, resetRateLimitForTests } from "./rate-limit";
 test("information request subject starts with the help topic", () => {
   assert.equal(
     informationRequestSubject("assessment"),
-    "Information Request - Assessment and roadmap",
+    "Information Request - Assessment",
   );
 });
 
@@ -61,7 +61,7 @@ test("rejects code and prompt text in contact fields", () => {
   form.set("interest", "assessment");
   assert.equal(
     validateContact(parseContactForm(form)),
-    "Please enter a valid company or family office name.",
+    "Please enter a valid organization name.",
   );
 
   const prompt = new FormData();

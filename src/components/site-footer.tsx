@@ -9,8 +9,8 @@ export function SiteFooter() {
       <div className="mx-auto flex max-w-6xl flex-col gap-8 px-6 py-12 md:flex-row md:items-end md:justify-between">
         <div className="max-w-md space-y-4">
           <div className="flex items-center gap-3">
-            <Mark className="size-6 text-accent" />
-            <p className="text-sm tracking-wide">{site.legalName}</p>
+            <Mark className="size-10 text-accent" />
+            <p className="font-heading text-xl tracking-tight sm:text-2xl">{site.legalName}</p>
           </div>
           <p className="text-sm leading-relaxed text-primary-foreground/70">
             {site.tagline}
