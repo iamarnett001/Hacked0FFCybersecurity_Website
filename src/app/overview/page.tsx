@@ -110,11 +110,8 @@ export default function OverviewPage() {
               </h2>
               <p className="mt-5 text-base leading-relaxed text-muted-foreground">
                 This is a conversation starter. Not a questionnaire that tries
-                to replace one. We use these details to size the discussion to
+                to replace one.                 We use these details to size the discussion to
                 your company.
-              </p>
-              <p className="mt-5 text-sm leading-relaxed text-accent">
-                {overview.pricing}
               </p>
             </div>
             <OverviewForm />

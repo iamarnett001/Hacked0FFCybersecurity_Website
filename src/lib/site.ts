@@ -32,9 +32,6 @@ export const overview = {
     "This overview answers the questions leaders actually ask before they spend more, or live with too little protection.",
   closing:
     "Cybersecurity is not the same for everyone. Let us show you what a program sized to you would look like from the summit of your own terrain.",
-  // Starting SKU for a single small site. Not a statement of who we serve.
-  pricing:
-    "The Cybersecurity Overview starts at $199 for a single site with less than 10 employees.",
   questions: [
     "What cyber risks do I need to protect against that are relevant to my business?",
     "How well is my current business prepared and protected from a cyber event?",
