@@ -29,7 +29,7 @@ export const overview = {
   eyebrow: "A first look sized to you",
   lead: "A personalized cybersecurity program overview. Not the same package for everyone.",
   positioning:
-    "This overview answers the questions leaders actually ask before they spend more, or live with too little protection.",
+    "This overview answers the questions that should be asked before organizations spend more, or live with too little protection.",
   closing:
     "Cybersecurity is not the same for everyone. Let us show you what a program sized to you would look like from the summit of your own terrain.",
   questions: [
