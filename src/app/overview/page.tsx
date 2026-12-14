@@ -2,17 +2,16 @@ import type { Metadata } from "next";
 
 import { Mark } from "@/components/mark";
 import { OverviewForm } from "@/components/overview-form";
-import { SiteFooter } from "@/components/site-footer";
-import { SiteHeader } from "@/components/site-header";
 import { overview, overviewPath, site } from "@/lib/site";
 
 export const metadata: Metadata = {
-  // Leave-behind page: reachable by URL, QR, and a quiet site link — not search.
+  // Leave-behind page: reachable by URL, QR, and a quiet site link. Not search.
   robots: { index: false, follow: true },
-  title: `${overview.title} — ${site.legalName}`,
+  title: `${overview.title} | ${site.legalName}`,
   description: overview.lead,
+  alternates: { canonical: overviewPath },
   openGraph: {
-    title: `${overview.title} — ${site.legalName}`,
+    title: `${overview.title} | ${site.legalName}`,
     description: overview.lead,
     type: "website",
     url: `https://${site.domain}${overviewPath}`,
@@ -21,8 +20,6 @@ export const metadata: Metadata = {
 
 export default function OverviewPage() {
   return (
-    <>
-      <SiteHeader />
       <main className="flex-1">
         <section className="relative overflow-hidden bg-primary text-primary-foreground">
           <div className="relative mx-auto max-w-6xl px-6 py-16 md:py-24">
@@ -110,7 +107,7 @@ export default function OverviewPage() {
               </h2>
               <p className="mt-5 text-base leading-relaxed text-muted-foreground">
                 This is a conversation starter. Not a questionnaire that tries
-                to replace one.                 We use these details to size the discussion to
+                to replace one. We use these details to size the discussion to
                 your company.
               </p>
             </div>
@@ -118,7 +115,5 @@ export default function OverviewPage() {
           </div>
         </section>
       </main>
-      <SiteFooter />
-    </>
   );
 }

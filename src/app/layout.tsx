@@ -1,7 +1,10 @@
 import type { Metadata } from "next";
 import { Cormorant_Garamond, Source_Sans_3 } from "next/font/google";
 
-import { site } from "@/lib/site";
+import { JsonLd } from "@/components/json-ld";
+import { SiteFooter } from "@/components/site-footer";
+import { SiteHeader } from "@/components/site-header";
+import { pages, site } from "@/lib/site";
 
 import "./globals.css";
 
@@ -21,13 +24,13 @@ const cormorant = Cormorant_Garamond({
 export const metadata: Metadata = {
   metadataBase: new URL(`https://${site.domain}`),
   title: {
-    default: "Sovereignty Cybersecurity",
+    default: `${pages.home.title} | ${site.legalName}`,
     template: "%s",
   },
-  description: site.description,
+  description: pages.home.description,
   openGraph: {
-    title: "Sovereignty Cybersecurity",
-    description: site.tagline,
+    title: `${pages.home.title} | ${site.legalName}`,
+    description: pages.home.description,
     type: "website",
     url: `https://${site.domain}`,
   },
@@ -44,7 +47,10 @@ export default function RootLayout({
       className={`${sourceSans.variable} ${cormorant.variable} h-full scroll-smooth antialiased`}
     >
       <body className="flex min-h-full flex-col overflow-x-hidden bg-background font-sans text-foreground">
+        <JsonLd />
+        <SiteHeader />
         {children}
+        <SiteFooter />
       </body>
     </html>
   );

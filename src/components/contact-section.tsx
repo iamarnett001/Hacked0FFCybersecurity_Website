@@ -1,17 +1,19 @@
 import { ContactForm } from "@/components/contact-form";
 import { site } from "@/lib/site";
 
-export function ContactSection() {
+export function ContactSection({ featured = false }: { featured?: boolean }) {
+  const Title = featured ? "h1" : "h2";
+
   return (
-    <section id="contact" className="scroll-mt-24">
+    <section>
       <div className="mx-auto grid max-w-6xl gap-12 px-6 py-20 md:py-24 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)]">
         <div>
           <p className="text-[11px] font-medium tracking-[0.28em] uppercase text-muted-foreground">
             Request more information
           </p>
-          <h2 className="mt-4 font-heading text-3xl leading-tight font-medium tracking-tight sm:text-4xl">
+          <Title className="mt-4 font-heading text-3xl leading-tight font-medium tracking-tight sm:text-4xl">
             Tell us what you are trying to protect.
-          </h2>
+          </Title>
           <p className="mt-5 text-base leading-relaxed text-muted-foreground">
             A short note is enough. We will reply with a proposed next step.
             That is usually a focused conversation, not a demo.

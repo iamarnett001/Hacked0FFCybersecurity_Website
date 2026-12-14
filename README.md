@@ -11,8 +11,9 @@ Live site: [https://sovereigntycyber.com](https://sovereigntycyber.com)
 
 - Next.js (App Router) and TypeScript
 - Tailwind CSS and shadcn/ui
-- Server Action contact form (`info@sovereigntycyber.com`)
-- Leave-behind **Cybersecurity Overview** page at [`/overview`](https://sovereigntycyber.com/overview) (QR / business card URL; not in the main nav)
+- Server Action contact form (`info@sovereigntycyber.com`) at [`/contact`](https://sovereigntycyber.com/contact)
+- Public routes: [`/`](https://sovereigntycyber.com/), [`/why`](https://sovereigntycyber.com/why), [`/services`](https://sovereigntycyber.com/services), [`/about`](https://sovereigntycyber.com/about), [`/contact`](https://sovereigntycyber.com/contact)
+- Leave-behind **Cybersecurity Overview** page at [`/overview`](https://sovereigntycyber.com/overview) (QR / business card URL; not in the main nav or sitemap)
 - Cloudflare Workers via OpenNext (`@opennextjs/cloudflare`)
 
 ## Repository

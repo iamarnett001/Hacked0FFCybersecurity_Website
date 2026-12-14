@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 import { Mark } from "@/components/mark";
 import { site } from "@/lib/site";
 
@@ -27,18 +29,18 @@ export function Hero() {
               {site.positioning}
             </p>
             <div className="flex flex-col gap-3 sm:flex-row sm:items-center">
-              <a
-                href="#contact"
+              <Link
+                href="/contact"
                 className="inline-flex h-11 items-center justify-center rounded-md bg-primary-foreground px-5 text-sm font-medium text-primary transition-colors hover:bg-primary-foreground/90"
               >
                 Request a conversation
-              </a>
-              <a
-                href="#services"
+              </Link>
+              <Link
+                href="/services"
                 className="inline-flex h-11 items-center justify-center rounded-md border border-primary-foreground/80 bg-transparent px-5 text-sm font-medium text-primary-foreground transition-colors hover:bg-primary-foreground/10"
               >
                 See how we work
-              </a>
+              </Link>
             </div>
           </div>
           <aside className="border border-primary-foreground/15 bg-primary-foreground/5 p-6 backdrop-blur-sm md:p-8">

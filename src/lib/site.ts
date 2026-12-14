@@ -14,11 +14,60 @@ Every team has a different journey. We stay flexible and work only where you nee
     "Fractional cybersecurity leadership for organizations that need seasoned judgment without standing up a full security department. Work with us on the full climb or only on the parts you need.",
 } as const;
 
+export const pages = {
+  home: {
+    path: "/",
+    title: "Fractional Cyber Leadership",
+    description:
+      "Fractional cybersecurity leadership for organizations that need a senior counterpart, not another stack of tools. Work the full climb or only parts you need.",
+  },
+  why: {
+    path: "/why",
+    title: "Why Cybersecurity Programs Fail",
+    description:
+      "Attackers follow the easiest route. Industry figures on breach cost, ransomware, vendors, and AI, and why a program without ownership fails at any size.",
+  },
+  services: {
+    path: "/services",
+    title: "Cybersecurity Services",
+    description:
+      "Fractional cybersecurity leadership, plus assessment, incident response planning, vendor oversight, and security program development when they belong.",
+  },
+  about: {
+    path: "/about",
+    title: "Who This Is For",
+    description:
+      "Built for organizations that need senior judgment rather than another product. Who this relationship is for, and what changes when someone owns the program.",
+  },
+  contact: {
+    path: "/contact",
+    title: "Request a Conversation",
+    description:
+      "Request a conversation about fractional cybersecurity leadership. Tell us what you are trying to protect. A short note is enough to start the conversation.",
+  },
+} as const;
+
 export const nav = [
-  { href: "/#why", label: "Why it matters" },
-  { href: "/#services", label: "Services" },
-  { href: "/#outcomes", label: "Outcomes" },
-  { href: "/#contact", label: "Request a conversation" },
+  { href: pages.why.path, label: "Why it matters" },
+  { href: pages.services.path, label: "Services" },
+  { href: pages.about.path, label: "About" },
+  { href: pages.contact.path, label: "Contact" },
+] as const;
+
+export const sitemapEntries = [
+  { path: pages.home.path, changeFrequency: "monthly" as const, priority: 1 },
+  { path: pages.why.path, changeFrequency: "monthly" as const, priority: 0.8 },
+  {
+    path: pages.services.path,
+    changeFrequency: "monthly" as const,
+    priority: 0.9,
+  },
+  { path: pages.about.path, changeFrequency: "monthly" as const, priority: 0.7 },
+  {
+    path: pages.contact.path,
+    changeFrequency: "yearly" as const,
+    priority: 0.6,
+  },
 ] as const;
 
 // Stable QR / business-card URL. Do not rename this path when copy changes.

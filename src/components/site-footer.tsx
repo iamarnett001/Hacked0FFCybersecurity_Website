@@ -16,7 +16,31 @@ export function SiteFooter() {
             {site.tagline}
           </p>
         </div>
-        <div className="space-y-2 text-sm">
+        <nav className="space-y-2 text-sm" aria-label="Footer">
+          <Link
+            href="/why"
+            className="block text-primary-foreground/80 underline-offset-4 hover:text-primary-foreground hover:underline"
+          >
+            Why cybersecurity programs fail
+          </Link>
+          <Link
+            href="/services"
+            className="block text-primary-foreground/80 underline-offset-4 hover:text-primary-foreground hover:underline"
+          >
+            Our security services
+          </Link>
+          <Link
+            href="/about"
+            className="block text-primary-foreground/80 underline-offset-4 hover:text-primary-foreground hover:underline"
+          >
+            Who this relationship is for
+          </Link>
+          <Link
+            href="/contact"
+            className="block text-primary-foreground/80 underline-offset-4 hover:text-primary-foreground hover:underline"
+          >
+            Request a conversation
+          </Link>
           <Link
             href="/overview"
             className="block text-primary-foreground/80 underline-offset-4 hover:text-primary-foreground hover:underline"
@@ -32,7 +56,7 @@ export function SiteFooter() {
           <p className="text-primary-foreground/60">
             © {new Date().getFullYear()} {site.legalName}. All rights reserved.
           </p>
-        </div>
+        </nav>
       </div>
     </footer>
   );

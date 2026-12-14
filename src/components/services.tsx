@@ -1,16 +1,19 @@
 import { leadership, services } from "@/lib/site";
 
-export function Services() {
+export function Services({ featured = false }: { featured?: boolean }) {
+  const Title = featured ? "h1" : "h2";
+  const Subtitle = featured ? "h2" : "h3";
+
   return (
-    <section id="services" className="scroll-mt-24 border-b border-border">
+    <section className="border-b border-border">
       <div className="mx-auto max-w-6xl px-6 py-20 md:py-24">
         <div className="max-w-2xl">
           <p className="text-[11px] font-medium tracking-[0.28em] uppercase text-muted-foreground">
             How we work
           </p>
-          <h2 className="mt-4 font-heading text-3xl leading-tight font-medium tracking-tight sm:text-4xl">
+          <Title className="mt-4 font-heading text-3xl leading-tight font-medium tracking-tight sm:text-4xl">
             Fractional leadership first. Focused work when it belongs.
-          </h2>
+          </Title>
           <p className="mt-5 text-base leading-relaxed text-muted-foreground">
             Retain a senior cybersecurity counterpart who has already walked
             this terrain. We can take the full climb with you or only the parts
@@ -22,9 +25,9 @@ export function Services() {
           <p className="text-[11px] font-medium tracking-[0.22em] uppercase text-muted-foreground">
             Primary offering
           </p>
-          <h3 className="mt-3 font-heading text-3xl font-medium tracking-tight">
+          <Subtitle className="mt-3 font-heading text-3xl font-medium tracking-tight">
             {leadership.title}
-          </h3>
+          </Subtitle>
           <p className="mt-2 text-sm font-medium text-foreground/80">
             {leadership.offer}
           </p>
@@ -57,9 +60,9 @@ export function Services() {
                 {service.number}
               </p>
               <div>
-                <h3 className="font-heading text-2xl font-medium tracking-tight">
+                <Subtitle className="font-heading text-2xl font-medium tracking-tight">
                   {service.title}
-                </h3>
+                </Subtitle>
                 <p className="mt-2 text-sm font-medium text-foreground/80">
                   {service.offer}
                 </p>

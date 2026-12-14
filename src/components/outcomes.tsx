@@ -2,7 +2,7 @@ import { outcomes } from "@/lib/site";
 
 export function Outcomes() {
   return (
-    <section id="outcomes" className="scroll-mt-24 border-b border-border">
+    <section className="border-b border-border">
       <div className="mx-auto max-w-6xl px-6 py-20 md:py-24">
         <div className="grid gap-12 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)]">
           <div>
